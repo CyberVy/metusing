@@ -166,7 +166,7 @@ export function PitchVisualizer() {
                                 on_change={(device_id) => void pitch_controller.select_device(device_id)}
                                 placeholder="Select Microphone"
                                 align="left"
-                                indicator={<ChevronDown width={14} height={14} className="opacity-55" />}
+                                indicator={<ChevronDown width={14} height={14} className="text-ui-label-secondary" />}
                                 selected_indicator={<Check width={14} height={14} />}
                                 trigger_class_name="max-w-40 sm:max-w-56"
                                 menu_class_name="max-w-64 sm:max-w-80"
@@ -262,7 +262,7 @@ export function PitchVisualizer() {
                             value={channel_mode}
                             on_change={(mode) => pitch_controller.set_channel_mode(mode)}
                             align="left"
-                            indicator={<ChevronDown width={14} height={14} className="opacity-55" />}
+                            indicator={<ChevronDown width={14} height={14} className="text-ui-label-secondary" />}
                             selected_indicator={<Check width={14} height={14} />}
                             trigger_class_name="py-1 text-[11px]"
                             options={[
