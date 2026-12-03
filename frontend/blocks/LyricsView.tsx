@@ -96,7 +96,7 @@ export function LyricsList() {
     return (
         <div
             ref={attach_container}
-            className="flex-1 min-h-75 max-h-105 overflow-y-auto px-4 py-8 flex flex-col items-center gap-6 scrollbar-none select-none"
+            className="flex-1 min-h-75 max-h-105 overflow-y-auto px-4 py-8 flex flex-col items-center gap-6 scrollbar-none"
         >
             {lyrics.map((line, idx) => {
                 const is_active = idx === active_index

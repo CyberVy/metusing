@@ -25,7 +25,7 @@ function LaunchAnimation({ className, on_finish }: LaunchAnimationProps) {
     return (
         <div
             ref={attach_ref}
-            className={join_classes("fixed inset-0 z-50 bg-white dark:bg-black overflow-hidden select-none", className)}
+            className={join_classes("fixed inset-0 z-50 bg-white dark:bg-black overflow-hidden", className)}
         >
             <div className={`w-full h-full flex flex-col justify-center items-center`}>
                 <Transition
