@@ -1,5 +1,5 @@
 {
-    "name": "metusing",
+    "name": "resona",
     "version": "0.1.0",
     "private": true,
     "description": "Karaoke and Pitch Tracking App",
@@ -43,5 +43,5 @@
         "typescript": "^7.0.2",
         "vite": "^8.2.2"
     },
-    "title": "Metusing"
+    "title": "Resona"
 }

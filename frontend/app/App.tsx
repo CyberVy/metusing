@@ -34,7 +34,7 @@ export default function App() {
                             <Music className="w-4 h-4" />
                         </div>
                         <div>
-                            <h1 className="text-base font-bold tracking-tight text-black dark:text-white">Metusing</h1>
+                            <h1 className="text-base font-bold tracking-tight text-black dark:text-white">Resona</h1>
                             <p className="text-xs text-black/40 dark:text-white/40">Karaoke & Pitch Studio</p>
                         </div>
                     </div>

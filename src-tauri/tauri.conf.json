@@ -1,8 +1,8 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "Metusing",
+  "productName": "Resona",
   "version": "0.1.0",
-  "identifier": "com.metusing.app",
+  "identifier": "com.resona.app",
   "build": {
     "frontendDist": "../dist",
     "devUrl": "http://localhost:4001",
@@ -16,7 +16,7 @@
         "create": false,
         "visible": false,
         "url": "/",
-        "title": "Metusing",
+        "title": "Resona",
         "width": 800,
         "height": 600,
         "resizable": true,

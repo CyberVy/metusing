@@ -63,22 +63,22 @@ export class PitchController extends EventTarget {
     constructor() {
         super()
         try {
-            const saved_vol = localStorage.getItem("metusing_monitor_volume")
+            const saved_vol = localStorage.getItem("resona_monitor_volume")
             if (saved_vol !== null) {
                 const parsed = parseFloat(saved_vol)
                 if (!isNaN(parsed) && parsed >= 0 && parsed <= 1) {
                     this.monitor_volume = parsed
                 }
             }
-            const saved_enabled = localStorage.getItem("metusing_monitor_enabled")
+            const saved_enabled = localStorage.getItem("resona_monitor_enabled")
             if (saved_enabled !== null) {
                 this.is_monitor_enabled = saved_enabled === "true"
             }
-            const saved_device = localStorage.getItem("metusing_selected_audio_input")
+            const saved_device = localStorage.getItem("resona_selected_audio_input")
             if (saved_device) {
                 this.selected_device_id = saved_device
             }
-            const saved_mode = localStorage.getItem("metusing_channel_mode")
+            const saved_mode = localStorage.getItem("resona_channel_mode")
             if (saved_mode === "mono" || saved_mode === "stereo" || saved_mode === "left" || saved_mode === "right") {
                 this.channel_mode = saved_mode
             }
@@ -174,7 +174,7 @@ export class PitchController extends EventTarget {
         }
         this.selected_device_id = device_id
         try {
-            localStorage.setItem("metusing_selected_audio_input", device_id)
+            localStorage.setItem("resona_selected_audio_input", device_id)
         } catch {
             // ignore
         }
@@ -286,7 +286,7 @@ export class PitchController extends EventTarget {
     public set_monitor_enabled = async (enabled: boolean): Promise<void> => {
         this.is_monitor_enabled = enabled
         try {
-            localStorage.setItem("metusing_monitor_enabled", enabled ? "true" : "false")
+            localStorage.setItem("resona_monitor_enabled", enabled ? "true" : "false")
         } catch {
             // ignore
         }
@@ -311,7 +311,7 @@ export class PitchController extends EventTarget {
         const clamped = Math.max(0, Math.min(1, Math.round(volume * 100) / 100))
         this.monitor_volume = clamped
         try {
-            localStorage.setItem("metusing_monitor_volume", clamped.toString())
+            localStorage.setItem("resona_monitor_volume", clamped.toString())
         } catch {
             // ignore
         }
@@ -327,7 +327,7 @@ export class PitchController extends EventTarget {
         }
         this.channel_mode = mode
         try {
-            localStorage.setItem("metusing_channel_mode", mode)
+            localStorage.setItem("resona_channel_mode", mode)
         } catch {
             // ignore
         }

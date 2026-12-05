@@ -1,6 +1,6 @@
 name: app
 options:
-  bundleIdPrefix: com.metusing.app
+  bundleIdPrefix: com.resona.app
   deploymentTarget:
     iOS: 15.0
 fileGroups: [../../src]
@@ -10,8 +10,8 @@ configs:
 settingGroups:
   app:
     base:
-      PRODUCT_NAME: Metusing
-      PRODUCT_BUNDLE_IDENTIFIER: com.metusing.app
+      PRODUCT_NAME: Resona
+      PRODUCT_BUNDLE_IDENTIFIER: com.resona.app
 targetTemplates:
   app:
     type: application
